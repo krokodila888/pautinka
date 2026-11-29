@@ -1,1 +1,0 @@
-import{Hn as e}from"./RoundAction-BBIHGwLM.js";var t={"--felt":`url(${e(`table.felt`)})`};export{t};
