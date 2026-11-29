@@ -1,1 +1,0 @@
-import{Un as e}from"./RoundAction-DvNidkhp.js";var t={"--felt":`url(${e(`table.felt`)})`};export{t};
