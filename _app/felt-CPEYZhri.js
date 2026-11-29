@@ -1,0 +1,1 @@
+import{Rn as e}from"./RoundAction-guT-hocU.js";var t={"--felt":`url(${e(`table.felt`)})`};export{t};
