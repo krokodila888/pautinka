@@ -1,1 +1,0 @@
-import{Ln as e,d as t}from"./RoundAction-UrrP933F.js";import{t as n}from"./useThinkingVoice-DeAzu56E.js";var r=t();function i({faces:t,mood:i,label:a,className:o=``}){let s=t[i]??t.calm;return n(t,i),(0,r.jsx)(`div`,{className:`portrait ${o}`,role:`img`,"aria-label":a,children:(0,r.jsx)(`img`,{className:`portrait__img`,src:e(s),alt:``,draggable:!1},s)})}export{i as t};
