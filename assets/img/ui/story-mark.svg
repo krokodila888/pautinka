@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <!-- Метка обычного (сюжетного) квеста на экране дома: золотистый «!» с тёмной обводкой, без фона.
-       Золотистая подсветка – в house.css (drop-shadow). -->
+  <!-- Метка обычного (сюжетного) квеста: тёплый янтарный «!» с тёмной обводкой, без фона.
+       Палочка скруглена сверху и снизу – в стиле остальных круглых элементов. Подсветка – в house.css / room.css. -->
   <defs>
     <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFE98A"/>
-      <stop offset="0.55" stop-color="#F5C02E"/>
-      <stop offset="1" stop-color="#D98E10"/>
+      <stop offset="0" stop-color="#FFD98C"/>
+      <stop offset="0.55" stop-color="#F2A63A"/>
+      <stop offset="1" stop-color="#C96E1E"/>
     </linearGradient>
   </defs>
   <g fill="url(#gold)" stroke="#3E2410" stroke-width="7" stroke-linejoin="round">
-    <path d="M50 10 h28 l-6 70 h-16 z"/>
+    <path d="M50 24 a14 14 0 0 1 28 0 l-6 52 a8 8 0 0 1 -16 0 z"/>
     <circle cx="64" cy="104" r="13"/>
   </g>
-  <path d="M56 18 h7 l-4 50 h-3 z" fill="#FFF6CF" opacity="0.7"/>
+  <path d="M56 24 a3.5 3.5 0 0 1 7 0 l-3.5 42 a1.5 1.5 0 0 1 -3 0 z" fill="#FFF1D6" opacity="0.7"/>
 </svg>
