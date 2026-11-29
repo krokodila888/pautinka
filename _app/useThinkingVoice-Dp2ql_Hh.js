@@ -1,0 +1,1 @@
+import{c as e,u as t,xr as n,yr as r}from"./RoundAction-DWFzT3ww.js";var i=n(r(),1);function a(n,r){(0,i.useEffect)(()=>{if(r!==`thinking`||!e(n))return;let i=window.setTimeout(()=>t(),600);return()=>window.clearTimeout(i)},[n,r])}export{a as t};

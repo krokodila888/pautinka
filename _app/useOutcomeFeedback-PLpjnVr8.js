@@ -1,0 +1,1 @@
+import{n as e,xr as t,yr as n}from"./RoundAction-DWFzT3ww.js";var r=t(n(),1);function i(t){let n=(0,r.useRef)(t);(0,r.useEffect)(()=>{t!==null&&t!==n.current&&(n.current=t,t===`win`?e.win():t===`loss`?e.loss():e.draw())},[t])}export{i as t};
